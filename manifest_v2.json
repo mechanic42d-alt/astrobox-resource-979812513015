@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "宣纸上铺一抹淡赭，远山与朱印相映。飞白、碑刻、圆篆三种字形，各有笔意。\n\n在表盘样式中切换飞白、碑刻或圆篆。上排为小时，下排为分钟，时制跟随系统。底部显示月日，息屏保留对应字形的轮廓与朱印。",
+    "icon" : "media/icon.png",
+    "id" : "979812513015",
+    "name" : "墨时",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
